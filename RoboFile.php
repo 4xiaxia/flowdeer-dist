@@ -1,4 +1,7 @@
 <?php
+
+require_once __DIR__ . '/vendor/autoload.php';
+
 /**
  * This is project's console commands configuration for Robo task runner.
  *
